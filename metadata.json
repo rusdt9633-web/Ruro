@@ -1,0 +1,6 @@
+{
+  "name": "BluePeak Logistics",
+  "description": "Premium enterprise logistics and shipment tracking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
